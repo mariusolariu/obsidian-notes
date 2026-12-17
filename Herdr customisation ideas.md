@@ -1,0 +1,1 @@
+- [ ] monitoring a deployment that runs on a shell or on a github pipeline
